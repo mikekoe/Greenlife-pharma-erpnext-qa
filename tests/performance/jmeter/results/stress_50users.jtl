@@ -1,0 +1,1001 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795964746142,123,GET items,200,OK,Stress_Tests 1-1,text,true,,849,262,1,1,http://greenlife.localhost:8000/api/resource/Item,120,0,9
+1795964746267,63,GET Warehouses,200,OK,Stress_Tests 1-1,text,true,,859,267,1,1,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964746331,66,GET Inventory,200,OK,Stress_Tests 1-1,text,true,,2975,372,1,1,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964746398,64,GET Work Order,200,OK,Stress_Tests 1-1,text,true,,3527,288,1,1,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,1
+1795964746463,60,GET items,200,OK,Stress_Tests 1-1,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,60,0,0
+1795964746513,64,GET items,200,OK,Stress_Tests 1-2,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964746524,66,GET Warehouses,200,OK,Stress_Tests 1-1,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,1
+1795964746577,62,GET Warehouses,200,OK,Stress_Tests 1-2,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,2
+1795964746591,59,GET Inventory,200,OK,Stress_Tests 1-1,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964746639,61,GET Inventory,200,OK,Stress_Tests 1-2,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964746651,60,GET Work Order,200,OK,Stress_Tests 1-1,text,true,,3527,288,2,2,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,60,0,1
+1795964746700,68,GET Work Order,200,OK,Stress_Tests 1-2,text,true,,3527,288,2,2,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,1
+1795964746712,59,GET items,200,OK,Stress_Tests 1-1,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,59,0,0
+1795964746768,61,GET items,200,OK,Stress_Tests 1-2,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,61,0,1
+1795964746772,66,GET Warehouses,200,OK,Stress_Tests 1-1,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964746830,59,GET Warehouses,200,OK,Stress_Tests 1-2,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,0
+1795964746839,59,GET Inventory,200,OK,Stress_Tests 1-1,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,58,0,1
+1795964746889,63,GET Inventory,200,OK,Stress_Tests 1-2,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964746898,63,GET Work Order,200,OK,Stress_Tests 1-1,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964746908,67,GET items,200,OK,Stress_Tests 1-3,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,67,0,1
+1795964746953,67,GET Work Order,200,OK,Stress_Tests 1-2,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964746962,63,GET items,200,OK,Stress_Tests 1-1,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964746976,72,GET Warehouses,200,OK,Stress_Tests 1-3,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,72,0,1
+1795964747021,68,GET items,200,OK,Stress_Tests 1-2,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964747026,64,GET Warehouses,200,OK,Stress_Tests 1-1,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,1
+1795964747048,66,GET Inventory,200,OK,Stress_Tests 1-3,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964747091,60,GET Inventory,200,OK,Stress_Tests 1-1,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964747089,62,GET Warehouses,200,OK,Stress_Tests 1-2,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,1
+1795964747115,64,GET Work Order,200,OK,Stress_Tests 1-3,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,1
+1795964747152,59,GET Inventory,200,OK,Stress_Tests 1-2,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964747152,62,GET Work Order,200,OK,Stress_Tests 1-1,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964747180,60,GET items,200,OK,Stress_Tests 1-3,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,0
+1795964747215,62,GET items,200,OK,Stress_Tests 1-1,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964747212,66,GET Work Order,200,OK,Stress_Tests 1-2,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964747241,70,GET Warehouses,200,OK,Stress_Tests 1-3,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964747277,69,GET Warehouses,200,OK,Stress_Tests 1-1,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964747278,68,GET items,200,OK,Stress_Tests 1-2,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,1
+1795964747310,65,GET items,200,OK,Stress_Tests 1-4,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964747311,64,GET Inventory,200,OK,Stress_Tests 1-3,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964747346,70,GET Inventory,200,OK,Stress_Tests 1-1,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,1
+1795964747346,70,GET Warehouses,200,OK,Stress_Tests 1-2,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964747376,74,GET Warehouses,200,OK,Stress_Tests 1-4,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964747376,75,GET Work Order,200,OK,Stress_Tests 1-3,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964747417,66,GET Inventory,200,OK,Stress_Tests 1-2,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964747417,78,GET Work Order,200,OK,Stress_Tests 1-1,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964747451,65,GET items,200,OK,Stress_Tests 1-3,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964747450,66,GET Inventory,200,OK,Stress_Tests 1-4,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964747483,62,GET Work Order,200,OK,Stress_Tests 1-2,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964747517,60,GET Warehouses,200,OK,Stress_Tests 1-3,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964747517,62,GET Work Order,200,OK,Stress_Tests 1-4,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,0
+1795964747546,61,GET items,200,OK,Stress_Tests 1-2,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964747580,58,GET items,200,OK,Stress_Tests 1-4,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,58,0,1
+1795964747578,60,GET Inventory,200,OK,Stress_Tests 1-3,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964747607,58,GET Warehouses,200,OK,Stress_Tests 1-2,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,58,0,1
+1795964747639,58,GET Warehouses,200,OK,Stress_Tests 1-4,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,58,0,0
+1795964747639,60,GET Work Order,200,OK,Stress_Tests 1-3,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,59,0,0
+1795964747666,63,GET Inventory,200,OK,Stress_Tests 1-2,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,0
+1795964747699,68,GET items,200,OK,Stress_Tests 1-3,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,1
+1795964747698,72,GET Inventory,200,OK,Stress_Tests 1-4,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964747706,69,GET items,200,OK,Stress_Tests 1-5,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,1
+1795964747730,76,GET Work Order,200,OK,Stress_Tests 1-2,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,0
+1795964747770,67,GET Work Order,200,OK,Stress_Tests 1-4,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,1
+1795964747767,72,GET Warehouses,200,OK,Stress_Tests 1-3,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964747775,64,GET Warehouses,200,OK,Stress_Tests 1-5,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,1
+1795964747839,59,GET Inventory,200,OK,Stress_Tests 1-3,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964747839,59,GET Inventory,200,OK,Stress_Tests 1-5,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964747838,61,GET items,200,OK,Stress_Tests 1-4,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964747899,59,GET Work Order,200,OK,Stress_Tests 1-5,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,59,0,0
+1795964747899,59,GET Work Order,200,OK,Stress_Tests 1-3,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,59,0,0
+1795964747900,63,GET Warehouses,200,OK,Stress_Tests 1-4,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964747959,62,GET items,200,OK,Stress_Tests 1-3,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964747959,62,GET items,200,OK,Stress_Tests 1-5,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964747964,62,GET Inventory,200,OK,Stress_Tests 1-4,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964748022,60,GET Warehouses,200,OK,Stress_Tests 1-5,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964748022,61,GET Warehouses,200,OK,Stress_Tests 1-3,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964748027,65,GET Work Order,200,OK,Stress_Tests 1-4,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964748083,65,GET Inventory,200,OK,Stress_Tests 1-3,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964748083,69,GET Inventory,200,OK,Stress_Tests 1-5,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964748093,67,GET items,200,OK,Stress_Tests 1-4,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964748108,68,GET items,200,OK,Stress_Tests 1-6,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,1
+1795964748149,74,GET Work Order,200,OK,Stress_Tests 1-3,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,0
+1795964748153,73,GET Work Order,200,OK,Stress_Tests 1-5,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964748161,74,GET Warehouses,200,OK,Stress_Tests 1-4,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,1
+1795964748177,69,GET Warehouses,200,OK,Stress_Tests 1-6,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964748227,63,GET items,200,OK,Stress_Tests 1-5,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964748236,62,GET Inventory,200,OK,Stress_Tests 1-4,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964748247,65,GET Inventory,200,OK,Stress_Tests 1-6,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964748291,63,GET Warehouses,200,OK,Stress_Tests 1-5,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964748299,63,GET Work Order,200,OK,Stress_Tests 1-4,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,0
+1795964748312,66,GET Work Order,200,OK,Stress_Tests 1-6,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964748355,64,GET Inventory,200,OK,Stress_Tests 1-5,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964748363,66,GET items,200,OK,Stress_Tests 1-4,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964748379,63,GET items,200,OK,Stress_Tests 1-6,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964748419,67,GET Work Order,200,OK,Stress_Tests 1-5,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964748430,63,GET Warehouses,200,OK,Stress_Tests 1-4,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964748443,69,GET Warehouses,200,OK,Stress_Tests 1-6,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964748486,73,GET items,200,OK,Stress_Tests 1-5,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,1
+1795964748493,66,GET Inventory,200,OK,Stress_Tests 1-4,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964748509,65,GET items,200,OK,Stress_Tests 1-7,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,65,0,1
+1795964748512,75,GET Inventory,200,OK,Stress_Tests 1-6,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,1
+1795964748559,69,GET Warehouses,200,OK,Stress_Tests 1-5,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964748559,72,GET Work Order,200,OK,Stress_Tests 1-4,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964748575,71,GET Warehouses,200,OK,Stress_Tests 1-7,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964748587,72,GET Work Order,200,OK,Stress_Tests 1-6,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964748628,66,GET Inventory,200,OK,Stress_Tests 1-5,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964748647,64,GET Inventory,200,OK,Stress_Tests 1-7,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964748660,62,GET items,200,OK,Stress_Tests 1-6,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964748694,65,GET Work Order,200,OK,Stress_Tests 1-5,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964748712,64,GET Work Order,200,OK,Stress_Tests 1-7,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,0
+1795964748722,63,GET Warehouses,200,OK,Stress_Tests 1-6,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964748760,66,GET items,200,OK,Stress_Tests 1-5,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964748776,64,GET items,200,OK,Stress_Tests 1-7,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964748785,64,GET Inventory,200,OK,Stress_Tests 1-6,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964748826,65,GET Warehouses,200,OK,Stress_Tests 1-5,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,65,0,1
+1795964748841,63,GET Warehouses,200,OK,Stress_Tests 1-7,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964748849,68,GET Work Order,200,OK,Stress_Tests 1-6,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,1
+1795964748892,69,GET Inventory,200,OK,Stress_Tests 1-5,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964748904,67,GET Inventory,200,OK,Stress_Tests 1-7,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964748909,70,GET items,200,OK,Stress_Tests 1-8,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,1
+1795964748917,69,GET items,200,OK,Stress_Tests 1-6,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,0
+1795964748962,72,GET Work Order,200,OK,Stress_Tests 1-5,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,0
+1795964748980,65,GET Warehouses,200,OK,Stress_Tests 1-8,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,65,0,1
+1795964748972,81,GET Work Order,200,OK,Stress_Tests 1-7,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964748986,67,GET Warehouses,200,OK,Stress_Tests 1-6,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,1
+1795964749053,60,GET items,200,OK,Stress_Tests 1-7,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,1
+1795964749053,60,GET Inventory,200,OK,Stress_Tests 1-6,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964749046,68,GET Inventory,200,OK,Stress_Tests 1-8,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,0
+1795964749113,68,GET Work Order,200,OK,Stress_Tests 1-6,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,1
+1795964749115,66,GET Work Order,200,OK,Stress_Tests 1-8,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964749113,73,GET Warehouses,200,OK,Stress_Tests 1-7,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964749181,62,GET items,200,OK,Stress_Tests 1-6,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964749181,62,GET items,200,OK,Stress_Tests 1-8,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964749186,69,GET Inventory,200,OK,Stress_Tests 1-7,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964749243,63,GET Warehouses,200,OK,Stress_Tests 1-6,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964749243,63,GET Warehouses,200,OK,Stress_Tests 1-8,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964749256,68,GET Work Order,200,OK,Stress_Tests 1-7,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,0
+1795964749306,64,GET Inventory,200,OK,Stress_Tests 1-8,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964749306,68,GET Inventory,200,OK,Stress_Tests 1-6,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964749311,64,GET items,200,OK,Stress_Tests 1-9,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964749324,72,GET items,200,OK,Stress_Tests 1-7,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,1
+1795964749375,66,GET Work Order,200,OK,Stress_Tests 1-6,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964749376,65,GET Warehouses,200,OK,Stress_Tests 1-9,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,65,0,0
+1795964749370,76,GET Work Order,200,OK,Stress_Tests 1-8,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,75,0,1
+1795964749397,60,GET Warehouses,200,OK,Stress_Tests 1-7,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964749441,64,GET Inventory,200,OK,Stress_Tests 1-9,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964749446,62,GET items,200,OK,Stress_Tests 1-8,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964749457,61,GET Inventory,200,OK,Stress_Tests 1-7,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,1
+1795964749508,60,GET Warehouses,200,OK,Stress_Tests 1-8,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,1
+1795964749506,65,GET Work Order,200,OK,Stress_Tests 1-9,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964749518,65,GET Work Order,200,OK,Stress_Tests 1-7,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964749569,66,GET Inventory,200,OK,Stress_Tests 1-8,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964749572,66,GET items,200,OK,Stress_Tests 1-9,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964749583,65,GET items,200,OK,Stress_Tests 1-7,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,1
+1795964749638,63,GET Warehouses,200,OK,Stress_Tests 1-9,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964749635,67,GET Work Order,200,OK,Stress_Tests 1-8,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964749649,63,GET Warehouses,200,OK,Stress_Tests 1-7,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964749702,64,GET items,200,OK,Stress_Tests 1-8,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964749701,69,GET Inventory,200,OK,Stress_Tests 1-9,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964749708,74,GET items,200,OK,Stress_Tests 1-10,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,74,0,0
+1795964749713,73,GET Inventory,200,OK,Stress_Tests 1-7,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,73,0,0
+1795964749767,69,GET Warehouses,200,OK,Stress_Tests 1-8,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964749770,74,GET Work Order,200,OK,Stress_Tests 1-9,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964749783,62,GET Warehouses,200,OK,Stress_Tests 1-10,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964749787,73,GET Work Order,200,OK,Stress_Tests 1-7,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964749836,67,GET Inventory,200,OK,Stress_Tests 1-8,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964749845,61,GET items,200,OK,Stress_Tests 1-9,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964749845,68,GET Inventory,200,OK,Stress_Tests 1-10,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,0
+1795964749907,64,GET Warehouses,200,OK,Stress_Tests 1-9,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,0
+1795964749903,68,GET Work Order,200,OK,Stress_Tests 1-8,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,1
+1795964749913,65,GET Work Order,200,OK,Stress_Tests 1-10,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964749972,61,GET items,200,OK,Stress_Tests 1-8,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964749972,62,GET Inventory,200,OK,Stress_Tests 1-9,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964749979,61,GET items,200,OK,Stress_Tests 1-10,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,1
+1795964750034,63,GET Warehouses,200,OK,Stress_Tests 1-8,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964750040,60,GET Warehouses,200,OK,Stress_Tests 1-10,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,1
+1795964750034,67,GET Work Order,200,OK,Stress_Tests 1-9,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964750098,61,GET Inventory,200,OK,Stress_Tests 1-8,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,0
+1795964750101,65,GET items,200,OK,Stress_Tests 1-9,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964750101,65,GET Inventory,200,OK,Stress_Tests 1-10,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964750109,66,GET items,200,OK,Stress_Tests 1-11,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964750166,67,GET Warehouses,200,OK,Stress_Tests 1-9,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,1
+1795964750166,68,GET Work Order,200,OK,Stress_Tests 1-10,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,1
+1795964750160,77,GET Work Order,200,OK,Stress_Tests 1-8,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964750175,65,GET Warehouses,200,OK,Stress_Tests 1-11,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,1
+1795964750234,62,GET Inventory,200,OK,Stress_Tests 1-9,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964750234,62,GET items,200,OK,Stress_Tests 1-10,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964750240,66,GET Inventory,200,OK,Stress_Tests 1-11,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964750296,60,GET Warehouses,200,OK,Stress_Tests 1-10,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,1
+1795964750296,63,GET Work Order,200,OK,Stress_Tests 1-9,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964750307,65,GET Work Order,200,OK,Stress_Tests 1-11,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964750357,62,GET Inventory,200,OK,Stress_Tests 1-10,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964750360,67,GET items,200,OK,Stress_Tests 1-9,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,67,0,1
+1795964750373,65,GET items,200,OK,Stress_Tests 1-11,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964750420,66,GET Work Order,200,OK,Stress_Tests 1-10,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964750428,62,GET Warehouses,200,OK,Stress_Tests 1-9,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964750438,63,GET Warehouses,200,OK,Stress_Tests 1-11,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964750490,70,GET Inventory,200,OK,Stress_Tests 1-9,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964750487,76,GET items,200,OK,Stress_Tests 1-10,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,75,0,0
+1795964750502,72,GET Inventory,200,OK,Stress_Tests 1-11,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964750507,69,GET items,200,OK,Stress_Tests 1-12,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964750563,70,GET Warehouses,200,OK,Stress_Tests 1-10,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964750560,74,GET Work Order,200,OK,Stress_Tests 1-9,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964750575,70,GET Work Order,200,OK,Stress_Tests 1-11,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,0
+1795964750576,69,GET Warehouses,200,OK,Stress_Tests 1-12,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964750634,65,GET Inventory,200,OK,Stress_Tests 1-10,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964750645,63,GET items,200,OK,Stress_Tests 1-11,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964750645,63,GET Inventory,200,OK,Stress_Tests 1-12,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964750700,65,GET Work Order,200,OK,Stress_Tests 1-10,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964750708,61,GET Warehouses,200,OK,Stress_Tests 1-11,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964750708,66,GET Work Order,200,OK,Stress_Tests 1-12,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964750766,66,GET items,200,OK,Stress_Tests 1-10,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964750770,62,GET Inventory,200,OK,Stress_Tests 1-11,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964750775,66,GET items,200,OK,Stress_Tests 1-12,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964750833,66,GET Work Order,200,OK,Stress_Tests 1-11,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964750833,68,GET Warehouses,200,OK,Stress_Tests 1-10,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964750841,61,GET Warehouses,200,OK,Stress_Tests 1-12,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964750899,66,GET items,200,OK,Stress_Tests 1-11,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964750902,69,GET Inventory,200,OK,Stress_Tests 1-10,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964750903,69,GET Inventory,200,OK,Stress_Tests 1-12,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964750910,69,GET items,200,OK,Stress_Tests 1-13,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,1
+1795964750965,76,GET Warehouses,200,OK,Stress_Tests 1-11,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,1
+1795964750971,72,GET Work Order,200,OK,Stress_Tests 1-10,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964750972,73,GET Work Order,200,OK,Stress_Tests 1-12,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,1
+1795964750979,74,GET Warehouses,200,OK,Stress_Tests 1-13,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,1
+1795964751042,65,GET Inventory,200,OK,Stress_Tests 1-11,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964751046,64,GET items,200,OK,Stress_Tests 1-12,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964751053,62,GET Inventory,200,OK,Stress_Tests 1-13,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,1
+1795964751111,61,GET Warehouses,200,OK,Stress_Tests 1-12,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964751108,67,GET Work Order,200,OK,Stress_Tests 1-11,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964751116,67,GET Work Order,200,OK,Stress_Tests 1-13,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964751172,66,GET Inventory,200,OK,Stress_Tests 1-12,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964751175,63,GET items,200,OK,Stress_Tests 1-11,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964751183,64,GET items,200,OK,Stress_Tests 1-13,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964751238,62,GET Warehouses,200,OK,Stress_Tests 1-11,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,1
+1795964751238,65,GET Work Order,200,OK,Stress_Tests 1-12,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964751247,61,GET Warehouses,200,OK,Stress_Tests 1-13,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964751303,63,GET items,200,OK,Stress_Tests 1-12,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964751301,69,GET Inventory,200,OK,Stress_Tests 1-11,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964751308,66,GET Inventory,200,OK,Stress_Tests 1-13,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964751308,71,GET items,200,OK,Stress_Tests 1-14,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,0
+1795964751370,65,GET Work Order,200,OK,Stress_Tests 1-11,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964751367,69,GET Warehouses,200,OK,Stress_Tests 1-12,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964751380,66,GET Warehouses,200,OK,Stress_Tests 1-14,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964751375,71,GET Work Order,200,OK,Stress_Tests 1-13,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,0
+1795964751436,67,GET Inventory,200,OK,Stress_Tests 1-12,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964751447,63,GET items,200,OK,Stress_Tests 1-13,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964751447,66,GET Inventory,200,OK,Stress_Tests 1-14,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964751503,67,GET Work Order,200,OK,Stress_Tests 1-12,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,1
+1795964751510,68,GET Warehouses,200,OK,Stress_Tests 1-13,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,1
+1795964751513,68,GET Work Order,200,OK,Stress_Tests 1-14,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,1
+1795964751570,64,GET items,200,OK,Stress_Tests 1-12,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964751579,58,GET Inventory,200,OK,Stress_Tests 1-13,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,58,0,0
+1795964751582,61,GET items,200,OK,Stress_Tests 1-14,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964751634,61,GET Warehouses,200,OK,Stress_Tests 1-12,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964751637,63,GET Work Order,200,OK,Stress_Tests 1-13,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964751644,60,GET Warehouses,200,OK,Stress_Tests 1-14,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964751696,69,GET Inventory,200,OK,Stress_Tests 1-12,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964751701,64,GET items,200,OK,Stress_Tests 1-13,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964751708,63,GET items,200,OK,Stress_Tests 1-15,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964751705,66,GET Inventory,200,OK,Stress_Tests 1-14,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964751766,68,GET Warehouses,200,OK,Stress_Tests 1-13,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964751765,72,GET Work Order,200,OK,Stress_Tests 1-12,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964751771,71,GET Warehouses,200,OK,Stress_Tests 1-15,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964751771,75,GET Work Order,200,OK,Stress_Tests 1-14,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,75,0,1
+1795964751834,63,GET Inventory,200,OK,Stress_Tests 1-13,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,0
+1795964751847,57,GET items,200,OK,Stress_Tests 1-14,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,57,0,0
+1795964751843,61,GET Inventory,200,OK,Stress_Tests 1-15,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,1
+1795964751897,62,GET Work Order,200,OK,Stress_Tests 1-13,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964751905,62,GET Warehouses,200,OK,Stress_Tests 1-14,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,0
+1795964751905,63,GET Work Order,200,OK,Stress_Tests 1-15,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,0
+1795964751960,64,GET items,200,OK,Stress_Tests 1-13,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964751968,65,GET items,200,OK,Stress_Tests 1-15,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964751968,65,GET Inventory,200,OK,Stress_Tests 1-14,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964752024,71,GET Warehouses,200,OK,Stress_Tests 1-13,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964752033,62,GET Warehouses,200,OK,Stress_Tests 1-15,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,1
+1795964752033,63,GET Work Order,200,OK,Stress_Tests 1-14,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964752095,67,GET Inventory,200,OK,Stress_Tests 1-15,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964752095,68,GET Inventory,200,OK,Stress_Tests 1-13,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964752096,70,GET items,200,OK,Stress_Tests 1-14,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964752106,73,GET items,200,OK,Stress_Tests 1-16,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,1
+1795964752163,69,GET Work Order,200,OK,Stress_Tests 1-15,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,69,0,0
+1795964752166,71,GET Warehouses,200,OK,Stress_Tests 1-14,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964752163,74,GET Work Order,200,OK,Stress_Tests 1-13,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,0
+1795964752179,71,GET Warehouses,200,OK,Stress_Tests 1-16,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964752232,64,GET items,200,OK,Stress_Tests 1-15,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964752238,58,GET Inventory,200,OK,Stress_Tests 1-14,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,58,0,0
+1795964752251,63,GET Inventory,200,OK,Stress_Tests 1-16,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,0
+1795964752296,63,GET Warehouses,200,OK,Stress_Tests 1-15,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964752297,62,GET Work Order,200,OK,Stress_Tests 1-14,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,0
+1795964752314,65,GET Work Order,200,OK,Stress_Tests 1-16,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964752359,60,GET Inventory,200,OK,Stress_Tests 1-15,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964752360,59,GET items,200,OK,Stress_Tests 1-14,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,59,0,0
+1795964752380,62,GET items,200,OK,Stress_Tests 1-16,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964752419,59,GET Warehouses,200,OK,Stress_Tests 1-14,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,1
+1795964752419,62,GET Work Order,200,OK,Stress_Tests 1-15,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964752443,59,GET Warehouses,200,OK,Stress_Tests 1-16,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,0
+1795964752478,63,GET Inventory,200,OK,Stress_Tests 1-14,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964752482,68,GET items,200,OK,Stress_Tests 1-15,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964752502,69,GET Inventory,200,OK,Stress_Tests 1-16,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964752509,68,GET items,200,OK,Stress_Tests 1-17,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,1
+1795964752542,73,GET Work Order,200,OK,Stress_Tests 1-14,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964752550,67,GET Warehouses,200,OK,Stress_Tests 1-15,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,1
+1795964752577,63,GET Warehouses,200,OK,Stress_Tests 1-17,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964752571,72,GET Work Order,200,OK,Stress_Tests 1-16,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,0
+1795964752618,66,GET Inventory,200,OK,Stress_Tests 1-15,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964752643,63,GET items,200,OK,Stress_Tests 1-16,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964752640,66,GET Inventory,200,OK,Stress_Tests 1-17,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964752684,62,GET Work Order,200,OK,Stress_Tests 1-15,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,0
+1795964752706,62,GET Warehouses,200,OK,Stress_Tests 1-16,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,1
+1795964752706,65,GET Work Order,200,OK,Stress_Tests 1-17,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964752746,60,GET items,200,OK,Stress_Tests 1-15,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,0
+1795964752768,64,GET Inventory,200,OK,Stress_Tests 1-16,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964752771,64,GET items,200,OK,Stress_Tests 1-17,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964752807,76,GET Warehouses,200,OK,Stress_Tests 1-15,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,0
+1795964752835,70,GET Warehouses,200,OK,Stress_Tests 1-17,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964752832,81,GET Work Order,200,OK,Stress_Tests 1-16,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,1
+1795964752883,69,GET Inventory,200,OK,Stress_Tests 1-15,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964752907,68,GET items,200,OK,Stress_Tests 1-18,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964752905,72,GET Inventory,200,OK,Stress_Tests 1-17,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,1
+1795964752913,65,GET items,200,OK,Stress_Tests 1-16,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,65,0,1
+1795964752953,69,GET Work Order,200,OK,Stress_Tests 1-15,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,69,0,0
+1795964752975,64,GET Warehouses,200,OK,Stress_Tests 1-18,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,1
+1795964752978,70,GET Warehouses,200,OK,Stress_Tests 1-16,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964752978,71,GET Work Order,200,OK,Stress_Tests 1-17,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,0
+1795964753039,65,GET Inventory,200,OK,Stress_Tests 1-18,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964753049,63,GET items,200,OK,Stress_Tests 1-17,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964753048,66,GET Inventory,200,OK,Stress_Tests 1-16,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964753104,66,GET Work Order,200,OK,Stress_Tests 1-18,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964753113,62,GET Warehouses,200,OK,Stress_Tests 1-17,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,0
+1795964753114,65,GET Work Order,200,OK,Stress_Tests 1-16,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964753170,67,GET items,200,OK,Stress_Tests 1-18,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,67,0,1
+1795964753179,65,GET items,200,OK,Stress_Tests 1-16,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,1
+1795964753176,70,GET Inventory,200,OK,Stress_Tests 1-17,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964753246,60,GET Work Order,200,OK,Stress_Tests 1-17,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,60,0,1
+1795964753238,68,GET Warehouses,200,OK,Stress_Tests 1-18,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964753245,67,GET Warehouses,200,OK,Stress_Tests 1-16,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964753306,71,GET items,200,OK,Stress_Tests 1-19,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964753306,72,GET items,200,OK,Stress_Tests 1-17,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,1
+1795964753306,74,GET Inventory,200,OK,Stress_Tests 1-18,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,1
+1795964753312,71,GET Inventory,200,OK,Stress_Tests 1-16,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,1
+1795964753378,71,GET Warehouses,200,OK,Stress_Tests 1-17,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964753377,75,GET Warehouses,200,OK,Stress_Tests 1-19,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,1
+1795964753380,72,GET Work Order,200,OK,Stress_Tests 1-18,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964753384,95,GET Work Order,200,OK,Stress_Tests 1-16,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,95,0,0
+1795964753449,65,GET Inventory,200,OK,Stress_Tests 1-17,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964753452,63,GET Inventory,200,OK,Stress_Tests 1-19,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964753452,66,GET items,200,OK,Stress_Tests 1-18,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964753514,67,GET Work Order,200,OK,Stress_Tests 1-17,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964753518,63,GET Warehouses,200,OK,Stress_Tests 1-18,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964753515,67,GET Work Order,200,OK,Stress_Tests 1-19,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964753582,60,GET items,200,OK,Stress_Tests 1-19,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,1
+1795964753581,62,GET items,200,OK,Stress_Tests 1-17,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964753581,66,GET Inventory,200,OK,Stress_Tests 1-18,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964753643,61,GET Warehouses,200,OK,Stress_Tests 1-17,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964753643,67,GET Warehouses,200,OK,Stress_Tests 1-19,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964753647,63,GET Work Order,200,OK,Stress_Tests 1-18,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964753711,64,GET Inventory,200,OK,Stress_Tests 1-19,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,0
+1795964753704,72,GET Inventory,200,OK,Stress_Tests 1-17,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,1
+1795964753711,68,GET items,200,OK,Stress_Tests 1-18,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964753706,78,GET items,200,OK,Stress_Tests 1-20,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,1
+1795964753776,81,GET Work Order,200,OK,Stress_Tests 1-17,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,1
+1795964753775,82,GET Work Order,200,OK,Stress_Tests 1-19,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,1
+1795964753779,83,GET Warehouses,200,OK,Stress_Tests 1-18,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964753785,79,GET Warehouses,200,OK,Stress_Tests 1-20,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964753858,63,GET items,200,OK,Stress_Tests 1-19,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964753863,61,GET Inventory,200,OK,Stress_Tests 1-18,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,1
+1795964753864,60,GET Inventory,200,OK,Stress_Tests 1-20,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,1
+1795964753921,60,GET Warehouses,200,OK,Stress_Tests 1-19,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,1
+1795964753925,58,GET Work Order,200,OK,Stress_Tests 1-18,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,58,0,0
+1795964753925,64,GET Work Order,200,OK,Stress_Tests 1-20,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,0
+1795964753984,62,GET items,200,OK,Stress_Tests 1-18,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964753981,66,GET Inventory,200,OK,Stress_Tests 1-19,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964753990,60,GET items,200,OK,Stress_Tests 1-20,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,0
+1795964754047,61,GET Warehouses,200,OK,Stress_Tests 1-18,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964754050,60,GET Warehouses,200,OK,Stress_Tests 1-20,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,1
+1795964754047,64,GET Work Order,200,OK,Stress_Tests 1-19,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,1
+1795964754112,65,GET items,200,OK,Stress_Tests 1-19,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964754111,67,GET Inventory,200,OK,Stress_Tests 1-20,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,0
+1795964754110,71,GET items,200,OK,Stress_Tests 1-21,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964754108,77,GET Inventory,200,OK,Stress_Tests 1-18,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,1
+1795964754177,70,GET Warehouses,200,OK,Stress_Tests 1-19,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964754178,70,GET Work Order,200,OK,Stress_Tests 1-20,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,0
+1795964754181,67,GET Warehouses,200,OK,Stress_Tests 1-21,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,1
+1795964754186,77,GET Work Order,200,OK,Stress_Tests 1-18,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964754248,62,GET Inventory,200,OK,Stress_Tests 1-19,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964754248,62,GET Inventory,200,OK,Stress_Tests 1-21,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,1
+1795964754248,66,GET items,200,OK,Stress_Tests 1-20,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964754311,62,GET Work Order,200,OK,Stress_Tests 1-21,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,0
+1795964754311,63,GET Work Order,200,OK,Stress_Tests 1-19,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,0
+1795964754315,59,GET Warehouses,200,OK,Stress_Tests 1-20,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,0
+1795964754373,66,GET items,200,OK,Stress_Tests 1-21,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964754375,64,GET items,200,OK,Stress_Tests 1-19,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,1
+1795964754375,64,GET Inventory,200,OK,Stress_Tests 1-20,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964754440,61,GET Work Order,200,OK,Stress_Tests 1-20,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,61,0,1
+1795964754439,62,GET Warehouses,200,OK,Stress_Tests 1-21,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,2
+1795964754440,61,GET Warehouses,200,OK,Stress_Tests 1-19,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,1
+1795964754502,64,GET Inventory,200,OK,Stress_Tests 1-21,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,0
+1795964754502,65,GET Inventory,200,OK,Stress_Tests 1-19,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964754502,68,GET items,200,OK,Stress_Tests 1-20,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964754506,69,GET items,200,OK,Stress_Tests 1-22,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,0
+1795964754576,61,GET Warehouses,200,OK,Stress_Tests 1-22,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964754567,73,GET Work Order,200,OK,Stress_Tests 1-21,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964754571,69,GET Warehouses,200,OK,Stress_Tests 1-20,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964754567,75,GET Work Order,200,OK,Stress_Tests 1-19,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,0
+1795964754641,59,GET items,200,OK,Stress_Tests 1-21,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,58,0,0
+1795964754641,59,GET Inventory,200,OK,Stress_Tests 1-20,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,0
+1795964754638,66,GET Inventory,200,OK,Stress_Tests 1-22,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964754700,59,GET Warehouses,200,OK,Stress_Tests 1-21,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,1
+1795964754700,61,GET Work Order,200,OK,Stress_Tests 1-20,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,61,0,1
+1795964754704,62,GET Work Order,200,OK,Stress_Tests 1-22,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964754762,62,GET items,200,OK,Stress_Tests 1-20,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964754759,66,GET Inventory,200,OK,Stress_Tests 1-21,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964754767,58,GET items,200,OK,Stress_Tests 1-22,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,58,0,0
+1795964754825,60,GET Warehouses,200,OK,Stress_Tests 1-22,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,1
+1795964754825,61,GET Warehouses,200,OK,Stress_Tests 1-20,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964754825,65,GET Work Order,200,OK,Stress_Tests 1-21,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964754886,68,GET Inventory,200,OK,Stress_Tests 1-20,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,0
+1795964754886,73,GET Inventory,200,OK,Stress_Tests 1-22,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,73,0,0
+1795964754891,70,GET items,200,OK,Stress_Tests 1-21,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964754910,80,GET items,200,OK,Stress_Tests 1-23,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964754955,77,GET Work Order,200,OK,Stress_Tests 1-20,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964754961,74,GET Warehouses,200,OK,Stress_Tests 1-21,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,0
+1795964754959,79,GET Work Order,200,OK,Stress_Tests 1-22,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,1
+1795964754990,68,GET Warehouses,200,OK,Stress_Tests 1-23,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,1
+1795964755035,65,GET Inventory,200,OK,Stress_Tests 1-21,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964755038,65,GET items,200,OK,Stress_Tests 1-22,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,1
+1795964755059,62,GET Inventory,200,OK,Stress_Tests 1-23,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964755100,63,GET Work Order,200,OK,Stress_Tests 1-21,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,1
+1795964755103,61,GET Warehouses,200,OK,Stress_Tests 1-22,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964755121,65,GET Work Order,200,OK,Stress_Tests 1-23,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964755164,60,GET Inventory,200,OK,Stress_Tests 1-22,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,60,0,0
+1795964755163,61,GET items,200,OK,Stress_Tests 1-21,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,1
+1795964755186,61,GET items,200,OK,Stress_Tests 1-23,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,1
+1795964755225,59,GET Warehouses,200,OK,Stress_Tests 1-21,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,59,0,0
+1795964755225,62,GET Work Order,200,OK,Stress_Tests 1-22,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,0
+1795964755247,64,GET Warehouses,200,OK,Stress_Tests 1-23,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,0
+1795964755285,64,GET Inventory,200,OK,Stress_Tests 1-21,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,0
+1795964755288,67,GET items,200,OK,Stress_Tests 1-22,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964755312,65,GET Inventory,200,OK,Stress_Tests 1-23,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,0
+1795964755307,71,GET items,200,OK,Stress_Tests 1-24,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,0
+1795964755349,71,GET Work Order,200,OK,Stress_Tests 1-21,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,1
+1795964755355,68,GET Warehouses,200,OK,Stress_Tests 1-22,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,1
+1795964755378,67,GET Work Order,200,OK,Stress_Tests 1-23,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964755378,67,GET Warehouses,200,OK,Stress_Tests 1-24,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964755423,64,GET Inventory,200,OK,Stress_Tests 1-22,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964755445,61,GET items,200,OK,Stress_Tests 1-23,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,1
+1795964755445,63,GET Inventory,200,OK,Stress_Tests 1-24,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,1
+1795964755487,65,GET Work Order,200,OK,Stress_Tests 1-22,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,0
+1795964755507,61,GET Warehouses,200,OK,Stress_Tests 1-23,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964755508,61,GET Work Order,200,OK,Stress_Tests 1-24,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,60,0,0
+1795964755552,63,GET items,200,OK,Stress_Tests 1-22,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964755569,62,GET items,200,OK,Stress_Tests 1-24,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,0
+1795964755568,63,GET Inventory,200,OK,Stress_Tests 1-23,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964755615,63,GET Warehouses,200,OK,Stress_Tests 1-22,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964755631,67,GET Warehouses,200,OK,Stress_Tests 1-24,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,1
+1795964755631,67,GET Work Order,200,OK,Stress_Tests 1-23,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,1
+1795964755679,66,GET Inventory,200,OK,Stress_Tests 1-22,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964755698,63,GET items,200,OK,Stress_Tests 1-23,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964755698,64,GET Inventory,200,OK,Stress_Tests 1-24,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,0
+1795964755707,73,GET items,200,OK,Stress_Tests 1-25,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,1
+1795964755745,72,GET Work Order,200,OK,Stress_Tests 1-22,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964755762,68,GET Warehouses,200,OK,Stress_Tests 1-23,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964755762,70,GET Work Order,200,OK,Stress_Tests 1-24,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,0
+1795964755780,69,GET Warehouses,200,OK,Stress_Tests 1-25,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964755832,69,GET items,200,OK,Stress_Tests 1-24,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,69,0,1
+1795964755831,71,GET Inventory,200,OK,Stress_Tests 1-23,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,0
+1795964755850,70,GET Inventory,200,OK,Stress_Tests 1-25,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964755902,70,GET Warehouses,200,OK,Stress_Tests 1-24,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964755902,74,GET Work Order,200,OK,Stress_Tests 1-23,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964755920,72,GET Work Order,200,OK,Stress_Tests 1-25,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964755977,69,GET items,200,OK,Stress_Tests 1-23,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,69,0,0
+1795964755972,77,GET Inventory,200,OK,Stress_Tests 1-24,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,1
+1795964755993,72,GET items,200,OK,Stress_Tests 1-25,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,72,0,0
+1795964756046,72,GET Warehouses,200,OK,Stress_Tests 1-23,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,72,0,1
+1795964756049,74,GET Work Order,200,OK,Stress_Tests 1-24,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964756066,75,GET Warehouses,200,OK,Stress_Tests 1-25,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,0
+1795964756111,78,GET items,200,OK,Stress_Tests 1-26,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964756119,84,GET Inventory,200,OK,Stress_Tests 1-23,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,84,0,0
+1795964756124,82,GET items,200,OK,Stress_Tests 1-24,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,82,0,0
+1795964756141,76,GET Inventory,200,OK,Stress_Tests 1-25,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,76,0,1
+1795964756189,83,GET Warehouses,200,OK,Stress_Tests 1-26,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964756206,79,GET Warehouses,200,OK,Stress_Tests 1-24,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,1
+1795964756204,85,GET Work Order,200,OK,Stress_Tests 1-23,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,85,0,0
+1795964756218,77,GET Work Order,200,OK,Stress_Tests 1-25,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964756272,71,GET Inventory,200,OK,Stress_Tests 1-26,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,1
+1795964756285,72,GET Inventory,200,OK,Stress_Tests 1-24,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,1
+1795964756296,65,GET items,200,OK,Stress_Tests 1-25,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,65,0,0
+1795964756343,74,GET Work Order,200,OK,Stress_Tests 1-26,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,1
+1795964756361,68,GET Warehouses,200,OK,Stress_Tests 1-25,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964756357,77,GET Work Order,200,OK,Stress_Tests 1-24,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964756417,69,GET items,200,OK,Stress_Tests 1-26,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,69,0,0
+1795964756429,67,GET Inventory,200,OK,Stress_Tests 1-25,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,3
+1795964756434,63,GET items,200,OK,Stress_Tests 1-24,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,1
+1795964756487,67,GET Warehouses,200,OK,Stress_Tests 1-26,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964756497,63,GET Warehouses,200,OK,Stress_Tests 1-24,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964756508,67,GET items,200,OK,Stress_Tests 1-27,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964756497,83,GET Work Order,200,OK,Stress_Tests 1-25,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,0
+1795964756554,74,GET Inventory,200,OK,Stress_Tests 1-26,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,1
+1795964756560,77,GET Inventory,200,OK,Stress_Tests 1-24,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,1
+1795964756576,76,GET Warehouses,200,OK,Stress_Tests 1-27,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,0
+1795964756581,78,GET items,200,OK,Stress_Tests 1-25,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964756628,84,GET Work Order,200,OK,Stress_Tests 1-26,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,1
+1795964756638,78,GET Work Order,200,OK,Stress_Tests 1-24,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,0
+1795964756652,80,GET Inventory,200,OK,Stress_Tests 1-27,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,1
+1795964756659,73,GET Warehouses,200,OK,Stress_Tests 1-25,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964756712,71,GET items,200,OK,Stress_Tests 1-26,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964756732,65,GET Work Order,200,OK,Stress_Tests 1-27,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964756732,65,GET Inventory,200,OK,Stress_Tests 1-25,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964756784,65,GET Warehouses,200,OK,Stress_Tests 1-26,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,64,0,0
+1795964756797,64,GET items,200,OK,Stress_Tests 1-27,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964756797,64,GET Work Order,200,OK,Stress_Tests 1-25,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,1
+1795964756849,69,GET Inventory,200,OK,Stress_Tests 1-26,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964756862,69,GET items,200,OK,Stress_Tests 1-25,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,0
+1795964756861,70,GET Warehouses,200,OK,Stress_Tests 1-27,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964756911,78,GET items,200,OK,Stress_Tests 1-28,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964756919,83,GET Work Order,200,OK,Stress_Tests 1-26,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,1
+1795964756931,82,GET Warehouses,200,OK,Stress_Tests 1-25,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,81,0,1
+1795964756931,82,GET Inventory,200,OK,Stress_Tests 1-27,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,1
+1795964756989,89,GET Warehouses,200,OK,Stress_Tests 1-28,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,89,0,1
+1795964757013,73,GET Work Order,200,OK,Stress_Tests 1-27,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,1
+1795964757013,79,GET Inventory,200,OK,Stress_Tests 1-25,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,1
+1795964757002,95,GET items,200,OK,Stress_Tests 1-26,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,95,0,1
+1795964757086,80,GET items,200,OK,Stress_Tests 1-27,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964757079,88,GET Inventory,200,OK,Stress_Tests 1-28,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,87,0,0
+1795964757098,83,GET Warehouses,200,OK,Stress_Tests 1-26,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,0
+1795964757093,96,GET Work Order,200,OK,Stress_Tests 1-25,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,96,0,0
+1795964757166,70,GET Warehouses,200,OK,Stress_Tests 1-27,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964757167,72,GET Work Order,200,OK,Stress_Tests 1-28,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,0
+1795964757181,70,GET Inventory,200,OK,Stress_Tests 1-26,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,1
+1795964757239,67,GET items,200,OK,Stress_Tests 1-28,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964757236,70,GET Inventory,200,OK,Stress_Tests 1-27,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,1
+1795964757251,76,GET Work Order,200,OK,Stress_Tests 1-26,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,1
+1795964757306,70,GET Warehouses,200,OK,Stress_Tests 1-28,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964757308,69,GET items,200,OK,Stress_Tests 1-29,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,1
+1795964757306,79,GET Work Order,200,OK,Stress_Tests 1-27,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,1
+1795964757327,89,GET items,200,OK,Stress_Tests 1-26,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,89,0,1
+1795964757377,73,GET Warehouses,200,OK,Stress_Tests 1-29,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964757377,76,GET Inventory,200,OK,Stress_Tests 1-28,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,76,0,0
+1795964757385,78,GET items,200,OK,Stress_Tests 1-27,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,1
+1795964757416,79,GET Warehouses,200,OK,Stress_Tests 1-26,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964757450,78,GET Inventory,200,OK,Stress_Tests 1-29,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,78,0,1
+1795964757453,80,GET Work Order,200,OK,Stress_Tests 1-28,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964757463,80,GET Warehouses,200,OK,Stress_Tests 1-27,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,80,0,1
+1795964757495,82,GET Inventory,200,OK,Stress_Tests 1-26,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,1
+1795964757528,87,GET Work Order,200,OK,Stress_Tests 1-29,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,87,0,0
+1795964757533,85,GET items,200,OK,Stress_Tests 1-28,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,85,0,0
+1795964757543,87,GET Inventory,200,OK,Stress_Tests 1-27,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,87,0,1
+1795964757577,84,GET Work Order,200,OK,Stress_Tests 1-26,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,1
+1795964757615,77,GET items,200,OK,Stress_Tests 1-29,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,77,0,1
+1795964757618,79,GET Warehouses,200,OK,Stress_Tests 1-28,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,1
+1795964757631,83,GET Work Order,200,OK,Stress_Tests 1-27,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,0
+1795964757693,75,GET Warehouses,200,OK,Stress_Tests 1-29,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,0
+1795964757697,77,GET Inventory,200,OK,Stress_Tests 1-28,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,1
+1795964757714,73,GET items,200,OK,Stress_Tests 1-27,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964757707,83,GET items,200,OK,Stress_Tests 1-30,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,83,0,0
+1795964757769,81,GET Inventory,200,OK,Stress_Tests 1-29,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,81,0,0
+1795964757774,89,GET Work Order,200,OK,Stress_Tests 1-28,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,89,0,1
+1795964757787,79,GET Warehouses,200,OK,Stress_Tests 1-27,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964757790,76,GET Warehouses,200,OK,Stress_Tests 1-30,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,0
+1795964757850,81,GET Work Order,200,OK,Stress_Tests 1-29,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,1
+1795964757864,80,GET items,200,OK,Stress_Tests 1-28,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,0
+1795964757866,81,GET Inventory,200,OK,Stress_Tests 1-30,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,81,0,1
+1795964757866,89,GET Inventory,200,OK,Stress_Tests 1-27,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,89,0,1
+1795964757931,85,GET items,200,OK,Stress_Tests 1-29,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,85,0,0
+1795964757945,74,GET Warehouses,200,OK,Stress_Tests 1-28,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,0
+1795964757948,78,GET Work Order,200,OK,Stress_Tests 1-30,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,0
+1795964757956,84,GET Work Order,200,OK,Stress_Tests 1-27,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,0
+1795964758016,70,GET Warehouses,200,OK,Stress_Tests 1-29,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964758019,76,GET Inventory,200,OK,Stress_Tests 1-28,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,76,0,2
+1795964758026,70,GET items,200,OK,Stress_Tests 1-30,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,70,0,1
+1795964758096,70,GET Warehouses,200,OK,Stress_Tests 1-30,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964758095,72,GET Work Order,200,OK,Stress_Tests 1-28,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964758087,84,GET Inventory,200,OK,Stress_Tests 1-29,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,84,0,0
+1795964758110,76,GET items,200,OK,Stress_Tests 1-31,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,76,0,0
+1795964758166,74,GET Inventory,200,OK,Stress_Tests 1-30,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964758167,75,GET items,200,OK,Stress_Tests 1-28,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,75,0,0
+1795964758171,84,GET Work Order,200,OK,Stress_Tests 1-29,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,0
+1795964758186,77,GET Warehouses,200,OK,Stress_Tests 1-31,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964758242,77,GET Warehouses,200,OK,Stress_Tests 1-28,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,1
+1795964758240,82,GET Work Order,200,OK,Stress_Tests 1-30,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,0
+1795964758256,82,GET items,200,OK,Stress_Tests 1-29,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,82,0,0
+1795964758263,79,GET Inventory,200,OK,Stress_Tests 1-31,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,1
+1795964758320,77,GET Inventory,200,OK,Stress_Tests 1-28,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964758323,80,GET items,200,OK,Stress_Tests 1-30,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964758339,75,GET Warehouses,200,OK,Stress_Tests 1-29,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,0
+1795964758342,86,GET Work Order,200,OK,Stress_Tests 1-31,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,86,0,0
+1795964758404,80,GET Warehouses,200,OK,Stress_Tests 1-30,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964758398,90,GET Work Order,200,OK,Stress_Tests 1-28,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,90,0,0
+1795964758414,82,GET Inventory,200,OK,Stress_Tests 1-29,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,0
+1795964758428,78,GET items,200,OK,Stress_Tests 1-31,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964758484,80,GET Inventory,200,OK,Stress_Tests 1-30,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,0
+1795964758506,70,GET items,200,OK,Stress_Tests 1-32,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964758496,83,GET Work Order,200,OK,Stress_Tests 1-29,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,0
+1795964758506,78,GET Warehouses,200,OK,Stress_Tests 1-31,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,0
+1795964758564,78,GET Work Order,200,OK,Stress_Tests 1-30,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,0
+1795964758577,71,GET Warehouses,200,OK,Stress_Tests 1-32,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964758584,80,GET Inventory,200,OK,Stress_Tests 1-31,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,1
+1795964758580,84,GET items,200,OK,Stress_Tests 1-29,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,84,0,0
+1795964758642,83,GET items,200,OK,Stress_Tests 1-30,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,83,0,0
+1795964758648,88,GET Inventory,200,OK,Stress_Tests 1-32,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,88,0,0
+1795964758665,88,GET Warehouses,200,OK,Stress_Tests 1-29,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,88,0,0
+1795964758664,100,GET Work Order,200,OK,Stress_Tests 1-31,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,100,0,1
+1795964758725,83,GET Warehouses,200,OK,Stress_Tests 1-30,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,0
+1795964758736,90,GET Work Order,200,OK,Stress_Tests 1-32,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,90,0,1
+1795964758754,74,GET Inventory,200,OK,Stress_Tests 1-29,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964758765,82,GET items,200,OK,Stress_Tests 1-31,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,82,0,0
+1795964758809,80,GET Inventory,200,OK,Stress_Tests 1-30,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,0
+1795964758826,77,GET items,200,OK,Stress_Tests 1-32,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,0
+1795964758829,80,GET Work Order,200,OK,Stress_Tests 1-29,text,true,,3527,288,5,5,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964758847,81,GET Warehouses,200,OK,Stress_Tests 1-31,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,81,0,0
+1795964758890,86,GET Work Order,200,OK,Stress_Tests 1-30,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,86,0,0
+1795964758904,79,GET Warehouses,200,OK,Stress_Tests 1-32,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964758906,81,GET items,200,OK,Stress_Tests 1-33,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,81,0,0
+1795964758928,79,GET Inventory,200,OK,Stress_Tests 1-31,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,0
+1795964758976,79,GET items,200,OK,Stress_Tests 1-30,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,79,0,0
+1795964758984,81,GET Inventory,200,OK,Stress_Tests 1-32,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,81,0,0
+1795964758987,83,GET Warehouses,200,OK,Stress_Tests 1-33,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,0
+1795964759007,90,GET Work Order,200,OK,Stress_Tests 1-31,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,90,0,1
+1795964759055,88,GET Warehouses,200,OK,Stress_Tests 1-30,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,88,0,0
+1795964759065,82,GET Work Order,200,OK,Stress_Tests 1-32,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,1
+1795964759071,82,GET Inventory,200,OK,Stress_Tests 1-33,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,0
+1795964759097,101,GET items,200,OK,Stress_Tests 1-31,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,101,0,1
+1795964759147,74,GET items,200,OK,Stress_Tests 1-32,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,74,0,0
+1795964759144,78,GET Inventory,200,OK,Stress_Tests 1-30,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,78,0,0
+1795964759153,85,GET Work Order,200,OK,Stress_Tests 1-33,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,85,0,1
+1795964759198,86,GET Warehouses,200,OK,Stress_Tests 1-31,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,85,0,0
+1795964759221,87,GET Warehouses,200,OK,Stress_Tests 1-32,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,87,0,1
+1795964759222,93,GET Work Order,200,OK,Stress_Tests 1-30,text,true,,3527,288,5,5,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,93,0,1
+1795964759238,90,GET items,200,OK,Stress_Tests 1-33,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,90,0,0
+1795964759284,88,GET Inventory,200,OK,Stress_Tests 1-31,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,88,0,0
+1795964759309,74,GET Inventory,200,OK,Stress_Tests 1-32,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964759309,78,GET items,200,OK,Stress_Tests 1-34,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,0
+1795964759329,78,GET Warehouses,200,OK,Stress_Tests 1-33,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964759373,77,GET Work Order,200,OK,Stress_Tests 1-31,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964759387,67,GET Warehouses,200,OK,Stress_Tests 1-34,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964759383,77,GET Work Order,200,OK,Stress_Tests 1-32,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,1
+1795964759407,74,GET Inventory,200,OK,Stress_Tests 1-33,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964759450,70,GET items,200,OK,Stress_Tests 1-31,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964759454,69,GET Inventory,200,OK,Stress_Tests 1-34,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,0
+1795964759460,72,GET items,200,OK,Stress_Tests 1-32,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,1
+1795964759482,82,GET Work Order,200,OK,Stress_Tests 1-33,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,0
+1795964759520,74,GET Warehouses,200,OK,Stress_Tests 1-31,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,1
+1795964759523,73,GET Work Order,200,OK,Stress_Tests 1-34,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,1
+1795964759533,70,GET Warehouses,200,OK,Stress_Tests 1-32,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964759564,68,GET items,200,OK,Stress_Tests 1-33,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964759594,67,GET Inventory,200,OK,Stress_Tests 1-31,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964759597,68,GET items,200,OK,Stress_Tests 1-34,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964759604,64,GET Inventory,200,OK,Stress_Tests 1-32,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,0
+1795964759632,68,GET Warehouses,200,OK,Stress_Tests 1-33,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964759665,66,GET Warehouses,200,OK,Stress_Tests 1-34,text,true,,859,267,5,5,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964759661,78,GET Work Order,200,OK,Stress_Tests 1-31,text,true,,3527,288,5,5,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,1
+1795964759669,73,GET Work Order,200,OK,Stress_Tests 1-32,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964759700,78,GET Inventory,200,OK,Stress_Tests 1-33,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,78,0,1
+1795964759711,72,GET items,200,OK,Stress_Tests 1-35,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,0
+1795964759732,75,GET Inventory,200,OK,Stress_Tests 1-34,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,0
+1795964759742,77,GET items,200,OK,Stress_Tests 1-32,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,1
+1795964759778,75,GET Work Order,200,OK,Stress_Tests 1-33,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,75,0,1
+1795964759783,78,GET Warehouses,200,OK,Stress_Tests 1-35,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,0
+1795964759808,86,GET Work Order,200,OK,Stress_Tests 1-34,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,86,0,0
+1795964759819,80,GET Warehouses,200,OK,Stress_Tests 1-32,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,80,0,1
+1795964759853,77,GET items,200,OK,Stress_Tests 1-33,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,1
+1795964759862,72,GET Inventory,200,OK,Stress_Tests 1-35,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964759900,66,GET Inventory,200,OK,Stress_Tests 1-32,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964759894,73,GET items,200,OK,Stress_Tests 1-34,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,1
+1795964759930,68,GET Warehouses,200,OK,Stress_Tests 1-33,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,1
+1795964759934,75,GET Work Order,200,OK,Stress_Tests 1-35,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,75,0,1
+1795964759967,70,GET Warehouses,200,OK,Stress_Tests 1-34,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964759967,76,GET Work Order,200,OK,Stress_Tests 1-32,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,0
+1795964759998,78,GET Inventory,200,OK,Stress_Tests 1-33,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,78,0,1
+1795964760012,87,GET items,200,OK,Stress_Tests 1-35,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,87,0,1
+1795964760037,74,GET Inventory,200,OK,Stress_Tests 1-34,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,1
+1795964760076,73,GET Work Order,200,OK,Stress_Tests 1-33,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,1
+1795964760100,78,GET Warehouses,200,OK,Stress_Tests 1-35,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,0
+1795964760107,72,GET items,200,OK,Stress_Tests 1-36,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,0
+1795964760111,87,GET Work Order,200,OK,Stress_Tests 1-34,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,87,0,0
+1795964760150,80,GET items,200,OK,Stress_Tests 1-33,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,0
+1795964760178,81,GET Inventory,200,OK,Stress_Tests 1-35,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,81,0,1
+1795964760180,82,GET Warehouses,200,OK,Stress_Tests 1-36,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,82,0,1
+1795964760199,82,GET items,200,OK,Stress_Tests 1-34,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,82,0,0
+1795964760230,82,GET Warehouses,200,OK,Stress_Tests 1-33,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,82,0,1
+1795964760259,82,GET Work Order,200,OK,Stress_Tests 1-35,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,1
+1795964760263,79,GET Inventory,200,OK,Stress_Tests 1-36,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,0
+1795964760281,89,GET Warehouses,200,OK,Stress_Tests 1-34,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,89,0,1
+1795964760312,86,GET Inventory,200,OK,Stress_Tests 1-33,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,86,0,1
+1795964760341,85,GET items,200,OK,Stress_Tests 1-35,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,85,0,1
+1795964760342,84,GET Work Order,200,OK,Stress_Tests 1-36,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,0
+1795964760370,79,GET Inventory,200,OK,Stress_Tests 1-34,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,0
+1795964760398,79,GET Work Order,200,OK,Stress_Tests 1-33,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,0
+1795964760427,75,GET Warehouses,200,OK,Stress_Tests 1-35,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,0
+1795964760427,75,GET items,200,OK,Stress_Tests 1-36,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,75,0,0
+1795964760449,82,GET Work Order,200,OK,Stress_Tests 1-34,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,1
+1795964760502,76,GET Inventory,200,OK,Stress_Tests 1-35,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,76,0,0
+1795964760502,77,GET Warehouses,200,OK,Stress_Tests 1-36,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964760507,80,GET items,200,OK,Stress_Tests 1-37,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,0
+1795964760531,81,GET items,200,OK,Stress_Tests 1-34,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,81,0,1
+1795964760579,78,GET Inventory,200,OK,Stress_Tests 1-36,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,78,0,0
+1795964760579,79,GET Work Order,200,OK,Stress_Tests 1-35,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,0
+1795964760587,83,GET Warehouses,200,OK,Stress_Tests 1-37,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964760612,77,GET Warehouses,200,OK,Stress_Tests 1-34,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964760658,74,GET items,200,OK,Stress_Tests 1-35,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,74,0,0
+1795964760657,88,GET Work Order,200,OK,Stress_Tests 1-36,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,88,0,0
+1795964760671,75,GET Inventory,200,OK,Stress_Tests 1-37,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,0
+1795964760689,74,GET Inventory,200,OK,Stress_Tests 1-34,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964760732,80,GET Warehouses,200,OK,Stress_Tests 1-35,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,79,0,0
+1795964760745,77,GET items,200,OK,Stress_Tests 1-36,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,1
+1795964760746,76,GET Work Order,200,OK,Stress_Tests 1-37,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,1
+1795964760763,79,GET Work Order,200,OK,Stress_Tests 1-34,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,1
+1795964760812,70,GET Inventory,200,OK,Stress_Tests 1-35,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964760823,66,GET items,200,OK,Stress_Tests 1-37,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964760823,69,GET Warehouses,200,OK,Stress_Tests 1-36,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964760883,70,GET Work Order,200,OK,Stress_Tests 1-35,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,0
+1795964760892,66,GET Inventory,200,OK,Stress_Tests 1-36,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964760889,73,GET Warehouses,200,OK,Stress_Tests 1-37,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964760905,74,GET items,200,OK,Stress_Tests 1-38,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,74,0,1
+1795964760953,80,GET items,200,OK,Stress_Tests 1-35,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964760963,75,GET Inventory,200,OK,Stress_Tests 1-37,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,0
+1795964760958,83,GET Work Order,200,OK,Stress_Tests 1-36,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,1
+1795964760980,83,GET Warehouses,200,OK,Stress_Tests 1-38,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964761033,80,GET Warehouses,200,OK,Stress_Tests 1-35,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,80,0,2
+1795964761041,77,GET items,200,OK,Stress_Tests 1-36,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,77,0,0
+1795964761038,86,GET Work Order,200,OK,Stress_Tests 1-37,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,86,0,0
+1795964761063,80,GET Inventory,200,OK,Stress_Tests 1-38,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,0
+1795964761113,80,GET Inventory,200,OK,Stress_Tests 1-35,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,0
+1795964761118,85,GET Warehouses,200,OK,Stress_Tests 1-36,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,84,0,0
+1795964761124,83,GET items,200,OK,Stress_Tests 1-37,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,83,0,0
+1795964761143,87,GET Work Order,200,OK,Stress_Tests 1-38,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,86,0,0
+1795964761193,90,GET Work Order,200,OK,Stress_Tests 1-35,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,89,0,1
+1795964761203,85,GET Inventory,200,OK,Stress_Tests 1-36,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,85,0,0
+1795964761207,85,GET Warehouses,200,OK,Stress_Tests 1-37,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,85,0,1
+1795964761230,78,GET items,200,OK,Stress_Tests 1-38,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,1
+1795964761288,80,GET Work Order,200,OK,Stress_Tests 1-36,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964761292,80,GET Inventory,200,OK,Stress_Tests 1-37,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,1
+1795964761305,80,GET items,200,OK,Stress_Tests 1-39,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964761308,77,GET Warehouses,200,OK,Stress_Tests 1-38,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964761369,78,GET items,200,OK,Stress_Tests 1-36,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964761372,84,GET Work Order,200,OK,Stress_Tests 1-37,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,1
+1795964761385,76,GET Warehouses,200,OK,Stress_Tests 1-39,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,75,0,1
+1795964761385,82,GET Inventory,200,OK,Stress_Tests 1-38,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,1
+1795964761448,78,GET Warehouses,200,OK,Stress_Tests 1-36,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,0
+1795964761456,78,GET items,200,OK,Stress_Tests 1-37,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,1
+1795964761461,83,GET Inventory,200,OK,Stress_Tests 1-39,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,83,0,0
+1795964761467,85,GET Work Order,200,OK,Stress_Tests 1-38,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,1
+1795964761526,81,GET Inventory,200,OK,Stress_Tests 1-36,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,81,0,0
+1795964761534,85,GET Warehouses,200,OK,Stress_Tests 1-37,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,85,0,0
+1795964761544,84,GET Work Order,200,OK,Stress_Tests 1-39,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,84,0,0
+1795964761552,84,GET items,200,OK,Stress_Tests 1-38,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,84,0,0
+1795964761607,82,GET Work Order,200,OK,Stress_Tests 1-36,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,82,0,1
+1795964761620,78,GET Inventory,200,OK,Stress_Tests 1-37,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964761628,74,GET items,200,OK,Stress_Tests 1-39,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,74,0,0
+1795964761636,72,GET Warehouses,200,OK,Stress_Tests 1-38,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,72,0,1
+1795964761702,71,GET Warehouses,200,OK,Stress_Tests 1-39,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964761698,76,GET Work Order,200,OK,Stress_Tests 1-37,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,0
+1795964761708,72,GET items,200,OK,Stress_Tests 1-40,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,0
+1795964761708,84,GET Inventory,200,OK,Stress_Tests 1-38,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,84,0,0
+1795964761773,76,GET Inventory,200,OK,Stress_Tests 1-39,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,76,0,1
+1795964761774,85,GET items,200,OK,Stress_Tests 1-37,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,85,0,0
+1795964761781,81,GET Warehouses,200,OK,Stress_Tests 1-40,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,81,0,1
+1795964761792,78,GET Work Order,200,OK,Stress_Tests 1-38,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,1
+1795964761849,88,GET Work Order,200,OK,Stress_Tests 1-39,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,88,0,0
+1795964761859,85,GET Warehouses,200,OK,Stress_Tests 1-37,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,85,0,1
+1795964761863,85,GET Inventory,200,OK,Stress_Tests 1-40,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,85,0,0
+1795964761870,82,GET items,200,OK,Stress_Tests 1-38,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,82,0,0
+1795964761937,78,GET items,200,OK,Stress_Tests 1-39,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,78,0,0
+1795964761945,76,GET Inventory,200,OK,Stress_Tests 1-37,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,0
+1795964761948,81,GET Work Order,200,OK,Stress_Tests 1-40,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,1
+1795964761953,80,GET Warehouses,200,OK,Stress_Tests 1-38,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,80,0,0
+1795964762015,78,GET Warehouses,200,OK,Stress_Tests 1-39,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,1
+1795964762021,79,GET Work Order,200,OK,Stress_Tests 1-37,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,0
+1795964762030,76,GET items,200,OK,Stress_Tests 1-40,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,76,0,0
+1795964762033,74,GET Inventory,200,OK,Stress_Tests 1-38,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,1
+1795964762093,86,GET Inventory,200,OK,Stress_Tests 1-39,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,86,0,0
+1795964762106,86,GET Warehouses,200,OK,Stress_Tests 1-40,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,86,0,1
+1795964762107,89,GET Work Order,200,OK,Stress_Tests 1-38,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,89,0,1
+1795964762107,89,GET items,200,OK,Stress_Tests 1-41,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,89,0,0
+1795964762179,80,GET Work Order,200,OK,Stress_Tests 1-39,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964762192,84,GET Inventory,200,OK,Stress_Tests 1-40,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,84,0,0
+1795964762196,81,GET items,200,OK,Stress_Tests 1-38,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,81,0,1
+1795964762196,85,GET Warehouses,200,OK,Stress_Tests 1-41,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,85,0,1
+1795964762260,83,GET items,200,OK,Stress_Tests 1-39,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,83,0,0
+1795964762276,79,GET Work Order,200,OK,Stress_Tests 1-40,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,79,0,1
+1795964762282,74,GET Inventory,200,OK,Stress_Tests 1-41,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964762277,83,GET Warehouses,200,OK,Stress_Tests 1-38,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964762343,76,GET Warehouses,200,OK,Stress_Tests 1-39,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,0
+1795964762355,73,GET items,200,OK,Stress_Tests 1-40,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,1
+1795964762356,78,GET Work Order,200,OK,Stress_Tests 1-41,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,0
+1795964762360,77,GET Inventory,200,OK,Stress_Tests 1-38,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,1
+1795964762428,71,GET Warehouses,200,OK,Stress_Tests 1-40,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,0
+1795964762420,79,GET Inventory,200,OK,Stress_Tests 1-39,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,79,0,0
+1795964762434,78,GET items,200,OK,Stress_Tests 1-41,text,true,,849,262,5,5,http://greenlife.localhost:8000/api/resource/Item,78,0,1
+1795964762438,83,GET Work Order,200,OK,Stress_Tests 1-38,text,true,,3527,288,5,5,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,83,0,0
+1795964762506,70,GET items,200,OK,Stress_Tests 1-42,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964762500,77,GET Inventory,200,OK,Stress_Tests 1-40,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964762500,78,GET Work Order,200,OK,Stress_Tests 1-39,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,78,0,0
+1795964762513,83,GET Warehouses,200,OK,Stress_Tests 1-41,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,0
+1795964762577,74,GET Warehouses,200,OK,Stress_Tests 1-42,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,0
+1795964762578,75,GET items,200,OK,Stress_Tests 1-39,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,75,0,1
+1795964762577,81,GET Work Order,200,OK,Stress_Tests 1-40,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,0
+1795964762596,77,GET Inventory,200,OK,Stress_Tests 1-41,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964762653,76,GET Warehouses,200,OK,Stress_Tests 1-39,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,76,0,0
+1795964762652,77,GET Inventory,200,OK,Stress_Tests 1-42,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964762659,73,GET items,200,OK,Stress_Tests 1-40,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964762673,80,GET Work Order,200,OK,Stress_Tests 1-41,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964762729,70,GET Inventory,200,OK,Stress_Tests 1-39,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964762729,72,GET Work Order,200,OK,Stress_Tests 1-42,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,0
+1795964762732,73,GET Warehouses,200,OK,Stress_Tests 1-40,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964762753,73,GET items,200,OK,Stress_Tests 1-41,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964762805,82,GET Inventory,200,OK,Stress_Tests 1-40,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,82,0,1
+1795964762802,89,GET items,200,OK,Stress_Tests 1-42,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,89,0,0
+1795964762799,92,GET Work Order,200,OK,Stress_Tests 1-39,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,92,0,0
+1795964762826,84,GET Warehouses,200,OK,Stress_Tests 1-41,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,84,0,1
+1795964762892,67,GET Warehouses,200,OK,Stress_Tests 1-42,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,67,0,0
+1795964762887,76,GET Work Order,200,OK,Stress_Tests 1-40,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,1
+1795964762907,71,GET items,200,OK,Stress_Tests 1-43,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964762910,68,GET Inventory,200,OK,Stress_Tests 1-41,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964762960,74,GET Inventory,200,OK,Stress_Tests 1-42,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,74,0,0
+1795964762963,74,GET items,200,OK,Stress_Tests 1-40,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,74,0,1
+1795964762979,74,GET Work Order,200,OK,Stress_Tests 1-41,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,0
+1795964762979,74,GET Warehouses,200,OK,Stress_Tests 1-43,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,0
+1795964763037,66,GET Warehouses,200,OK,Stress_Tests 1-40,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964763034,72,GET Work Order,200,OK,Stress_Tests 1-42,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964763054,68,GET Inventory,200,OK,Stress_Tests 1-43,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,0
+1795964763053,70,GET items,200,OK,Stress_Tests 1-41,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,1
+1795964763107,67,GET items,200,OK,Stress_Tests 1-42,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964763104,71,GET Inventory,200,OK,Stress_Tests 1-40,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,0
+1795964763123,65,GET Warehouses,200,OK,Stress_Tests 1-41,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,65,0,1
+1795964763122,71,GET Work Order,200,OK,Stress_Tests 1-43,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,0
+1795964763174,66,GET Warehouses,200,OK,Stress_Tests 1-42,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964763175,68,GET Work Order,200,OK,Stress_Tests 1-40,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,68,0,0
+1795964763188,66,GET Inventory,200,OK,Stress_Tests 1-41,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,1
+1795964763193,67,GET items,200,OK,Stress_Tests 1-43,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,67,0,1
+1795964763240,70,GET Inventory,200,OK,Stress_Tests 1-42,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964763255,71,GET Work Order,200,OK,Stress_Tests 1-41,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,0
+1795964763260,69,GET Warehouses,200,OK,Stress_Tests 1-43,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964763307,70,GET items,200,OK,Stress_Tests 1-44,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,1
+1795964763310,81,GET Work Order,200,OK,Stress_Tests 1-42,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,0
+1795964763326,67,GET items,200,OK,Stress_Tests 1-41,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,0
+1795964763330,77,GET Inventory,200,OK,Stress_Tests 1-43,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,77,0,0
+1795964763378,74,GET Warehouses,200,OK,Stress_Tests 1-44,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,74,0,0
+1795964763394,70,GET Warehouses,200,OK,Stress_Tests 1-41,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964763391,73,GET items,200,OK,Stress_Tests 1-42,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964763408,73,GET Work Order,200,OK,Stress_Tests 1-43,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964763452,71,GET Inventory,200,OK,Stress_Tests 1-44,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,0
+1795964763465,63,GET Warehouses,200,OK,Stress_Tests 1-42,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,0
+1795964763465,72,GET Inventory,200,OK,Stress_Tests 1-41,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964763482,71,GET items,200,OK,Stress_Tests 1-43,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,0
+1795964763524,71,GET Work Order,200,OK,Stress_Tests 1-44,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,0
+1795964763528,70,GET Inventory,200,OK,Stress_Tests 1-42,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,1
+1795964763538,74,GET Work Order,200,OK,Stress_Tests 1-41,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,74,0,0
+1795964763554,70,GET Warehouses,200,OK,Stress_Tests 1-43,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964763595,66,GET items,200,OK,Stress_Tests 1-44,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,1
+1795964763598,65,GET Work Order,200,OK,Stress_Tests 1-42,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964763624,70,GET Inventory,200,OK,Stress_Tests 1-43,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964763664,59,GET items,200,OK,Stress_Tests 1-42,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,59,0,0
+1795964763661,63,GET Warehouses,200,OK,Stress_Tests 1-44,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964763694,67,GET Work Order,200,OK,Stress_Tests 1-43,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964763709,71,GET items,200,OK,Stress_Tests 1-45,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964763723,77,GET Warehouses,200,OK,Stress_Tests 1-42,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,77,0,0
+1795964763724,81,GET Inventory,200,OK,Stress_Tests 1-44,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,80,0,0
+1795964763761,80,GET items,200,OK,Stress_Tests 1-43,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,80,0,1
+1795964763780,78,GET Warehouses,200,OK,Stress_Tests 1-45,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,78,0,0
+1795964763801,73,GET Inventory,200,OK,Stress_Tests 1-42,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,73,0,0
+1795964763805,80,GET Work Order,200,OK,Stress_Tests 1-44,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,0
+1795964763842,83,GET Warehouses,200,OK,Stress_Tests 1-43,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,0
+1795964763858,73,GET Inventory,200,OK,Stress_Tests 1-45,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,73,0,0
+1795964763874,76,GET Work Order,200,OK,Stress_Tests 1-42,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,0
+1795964763886,73,GET items,200,OK,Stress_Tests 1-44,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964763932,63,GET Work Order,200,OK,Stress_Tests 1-45,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,0
+1795964763926,72,GET Inventory,200,OK,Stress_Tests 1-43,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964763959,65,GET Warehouses,200,OK,Stress_Tests 1-44,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,65,0,1
+1795964763999,63,GET Work Order,200,OK,Stress_Tests 1-43,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,63,0,0
+1795964763995,72,GET items,200,OK,Stress_Tests 1-45,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,72,0,1
+1795964764024,63,GET Inventory,200,OK,Stress_Tests 1-44,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,1
+1795964764068,61,GET Warehouses,200,OK,Stress_Tests 1-45,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,61,0,0
+1795964764062,71,GET items,200,OK,Stress_Tests 1-43,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,71,0,1
+1795964764087,71,GET Work Order,200,OK,Stress_Tests 1-44,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,71,0,1
+1795964764106,70,GET items,200,OK,Stress_Tests 1-46,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964764129,71,GET Inventory,200,OK,Stress_Tests 1-45,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,0
+1795964764133,69,GET Warehouses,200,OK,Stress_Tests 1-43,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,1
+1795964764159,76,GET items,200,OK,Stress_Tests 1-44,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,76,0,0
+1795964764176,71,GET Warehouses,200,OK,Stress_Tests 1-46,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,1
+1795964764202,69,GET Inventory,200,OK,Stress_Tests 1-43,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,1
+1795964764200,81,GET Work Order,200,OK,Stress_Tests 1-45,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,81,0,0
+1795964764236,71,GET Warehouses,200,OK,Stress_Tests 1-44,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,71,0,0
+1795964764248,71,GET Inventory,200,OK,Stress_Tests 1-46,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,71,0,0
+1795964764281,67,GET items,200,OK,Stress_Tests 1-45,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,67,0,1
+1795964764271,77,GET Work Order,200,OK,Stress_Tests 1-43,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,77,0,0
+1795964764307,65,GET Inventory,200,OK,Stress_Tests 1-44,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,65,0,1
+1795964764319,72,GET Work Order,200,OK,Stress_Tests 1-46,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964764348,66,GET Warehouses,200,OK,Stress_Tests 1-45,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,1
+1795964764372,66,GET Work Order,200,OK,Stress_Tests 1-44,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964764391,62,GET items,200,OK,Stress_Tests 1-46,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964764414,63,GET Inventory,200,OK,Stress_Tests 1-45,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,0
+1795964764438,63,GET items,200,OK,Stress_Tests 1-44,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964764453,63,GET Warehouses,200,OK,Stress_Tests 1-46,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,63,0,1
+1795964764477,70,GET Work Order,200,OK,Stress_Tests 1-45,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,1
+1795964764501,68,GET Warehouses,200,OK,Stress_Tests 1-44,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,68,0,0
+1795964764507,73,GET items,200,OK,Stress_Tests 1-47,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,73,0,0
+1795964764516,67,GET Inventory,200,OK,Stress_Tests 1-46,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964764547,83,GET items,200,OK,Stress_Tests 1-45,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,83,0,1
+1795964764569,69,GET Inventory,200,OK,Stress_Tests 1-44,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,69,0,1
+1795964764581,69,GET Warehouses,200,OK,Stress_Tests 1-47,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,69,0,0
+1795964764583,72,GET Work Order,200,OK,Stress_Tests 1-46,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964764630,73,GET Warehouses,200,OK,Stress_Tests 1-45,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,1
+1795964764639,73,GET Work Order,200,OK,Stress_Tests 1-44,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964764651,70,GET Inventory,200,OK,Stress_Tests 1-47,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,70,0,0
+1795964764656,70,GET items,200,OK,Stress_Tests 1-46,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,70,0,0
+1795964764703,68,GET Inventory,200,OK,Stress_Tests 1-45,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,68,0,0
+1795964764721,67,GET Work Order,200,OK,Stress_Tests 1-47,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964764726,72,GET Warehouses,200,OK,Stress_Tests 1-46,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,72,0,1
+1795964764772,61,GET Work Order,200,OK,Stress_Tests 1-45,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,61,0,0
+1795964764788,63,GET items,200,OK,Stress_Tests 1-47,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,63,0,0
+1795964764798,59,GET Inventory,200,OK,Stress_Tests 1-46,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964764833,61,GET items,200,OK,Stress_Tests 1-45,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,1
+1795964764852,63,GET Warehouses,200,OK,Stress_Tests 1-47,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,0
+1795964764857,66,GET Work Order,200,OK,Stress_Tests 1-46,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964764894,66,GET Warehouses,200,OK,Stress_Tests 1-45,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964764910,66,GET items,200,OK,Stress_Tests 1-48,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964764915,66,GET Inventory,200,OK,Stress_Tests 1-47,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964764923,69,GET items,200,OK,Stress_Tests 1-46,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,69,0,1
+1795964764961,66,GET Inventory,200,OK,Stress_Tests 1-45,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,66,0,0
+1795964764981,66,GET Work Order,200,OK,Stress_Tests 1-47,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,1
+1795964764977,74,GET Warehouses,200,OK,Stress_Tests 1-48,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,0
+1795964764993,70,GET Warehouses,200,OK,Stress_Tests 1-46,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964765027,80,GET Work Order,200,OK,Stress_Tests 1-45,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,80,0,1
+1795964765048,74,GET items,200,OK,Stress_Tests 1-47,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,74,0,0
+1795964765052,72,GET Inventory,200,OK,Stress_Tests 1-48,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964765063,72,GET Inventory,200,OK,Stress_Tests 1-46,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,1
+1795964765122,70,GET Warehouses,200,OK,Stress_Tests 1-47,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964765125,70,GET Work Order,200,OK,Stress_Tests 1-48,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,70,0,0
+1795964765135,73,GET Work Order,200,OK,Stress_Tests 1-46,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,1
+1795964765192,64,GET Inventory,200,OK,Stress_Tests 1-47,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,64,0,1
+1795964765195,61,GET items,200,OK,Stress_Tests 1-48,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964765209,64,GET items,200,OK,Stress_Tests 1-46,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,64,0,0
+1795964765256,83,GET Warehouses,200,OK,Stress_Tests 1-48,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,83,0,1
+1795964765256,88,GET Work Order,200,OK,Stress_Tests 1-47,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,88,0,0
+1795964765273,86,GET Warehouses,200,OK,Stress_Tests 1-46,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,86,0,1
+1795964765311,103,GET items,200,OK,Stress_Tests 1-49,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,103,0,1
+1795964765344,94,GET items,200,OK,Stress_Tests 1-47,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,94,0,1
+1795964765339,101,GET Inventory,200,OK,Stress_Tests 1-48,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,101,0,0
+1795964765359,95,GET Inventory,200,OK,Stress_Tests 1-46,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,95,0,0
+1795964765415,73,GET Warehouses,200,OK,Stress_Tests 1-49,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,73,0,0
+1795964765439,72,GET Warehouses,200,OK,Stress_Tests 1-47,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,72,0,0
+1795964765440,72,GET Work Order,200,OK,Stress_Tests 1-48,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964765454,76,GET Work Order,200,OK,Stress_Tests 1-46,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,76,0,1
+1795964765489,67,GET Inventory,200,OK,Stress_Tests 1-49,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,0
+1795964765512,66,GET items,200,OK,Stress_Tests 1-48,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,66,0,0
+1795964765511,67,GET Inventory,200,OK,Stress_Tests 1-47,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,1
+1795964765556,62,GET Work Order,200,OK,Stress_Tests 1-49,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964765578,60,GET Warehouses,200,OK,Stress_Tests 1-48,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964765578,62,GET Work Order,200,OK,Stress_Tests 1-47,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,62,0,1
+1795964765618,60,GET items,200,OK,Stress_Tests 1-49,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,60,0,1
+1795964765641,59,GET items,200,OK,Stress_Tests 1-47,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,59,0,0
+1795964765638,63,GET Inventory,200,OK,Stress_Tests 1-48,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,63,0,0
+1795964765678,66,GET Warehouses,200,OK,Stress_Tests 1-49,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964765700,66,GET Warehouses,200,OK,Stress_Tests 1-47,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,1
+1795964765701,69,GET Work Order,200,OK,Stress_Tests 1-48,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,69,0,0
+1795964765708,69,GET items,200,OK,Stress_Tests 1-50,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,68,0,0
+1795964765745,72,GET Inventory,200,OK,Stress_Tests 1-49,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,72,0,0
+1795964765767,75,GET Inventory,200,OK,Stress_Tests 1-47,text,true,,2975,372,4,4,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,75,0,0
+1795964765770,73,GET items,200,OK,Stress_Tests 1-48,text,true,,849,262,4,4,http://greenlife.localhost:8000/api/resource/Item,72,0,0
+1795964765777,70,GET Warehouses,200,OK,Stress_Tests 1-50,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,0
+1795964765817,67,GET Work Order,200,OK,Stress_Tests 1-49,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,67,0,0
+1795964765843,66,GET Warehouses,200,OK,Stress_Tests 1-48,text,true,,859,267,4,4,http://greenlife.localhost:8000/api/resource/Warehouse,66,0,0
+1795964765842,73,GET Work Order,200,OK,Stress_Tests 1-47,text,true,,3527,288,4,4,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,73,0,0
+1795964765847,73,GET Inventory,200,OK,Stress_Tests 1-50,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,73,0,1
+1795964765884,69,GET items,200,OK,Stress_Tests 1-49,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,69,0,1
+1795964765910,67,GET Inventory,200,OK,Stress_Tests 1-48,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,67,0,0
+1795964765920,64,GET Work Order,200,OK,Stress_Tests 1-50,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,64,0,0
+1795964765954,62,GET Warehouses,200,OK,Stress_Tests 1-49,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,0
+1795964765984,61,GET items,200,OK,Stress_Tests 1-50,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964765977,72,GET Work Order,200,OK,Stress_Tests 1-48,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,72,0,1
+1795964766016,61,GET Inventory,200,OK,Stress_Tests 1-49,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,1
+1795964766046,60,GET Warehouses,200,OK,Stress_Tests 1-50,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964766050,61,GET items,200,OK,Stress_Tests 1-48,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964766077,66,GET Work Order,200,OK,Stress_Tests 1-49,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,66,0,0
+1795964766106,62,GET Inventory,200,OK,Stress_Tests 1-50,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964766111,70,GET Warehouses,200,OK,Stress_Tests 1-48,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,70,0,1
+1795964766144,61,GET items,200,OK,Stress_Tests 1-49,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,61,0,0
+1795964766167,65,GET Work Order,200,OK,Stress_Tests 1-50,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,65,0,1
+1795964766180,63,GET Inventory,200,OK,Stress_Tests 1-48,text,true,,2975,372,3,3,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,62,0,0
+1795964766205,62,GET Warehouses,200,OK,Stress_Tests 1-49,text,true,,859,267,3,3,http://greenlife.localhost:8000/api/resource/Warehouse,62,0,0
+1795964766232,62,GET items,200,OK,Stress_Tests 1-50,text,true,,849,262,3,3,http://greenlife.localhost:8000/api/resource/Item,62,0,1
+1795964766243,61,GET Work Order,200,OK,Stress_Tests 1-48,text,true,,3527,288,3,3,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,61,0,0
+1795964766267,61,GET Inventory,200,OK,Stress_Tests 1-49,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,61,0,0
+1795964766294,58,GET Warehouses,200,OK,Stress_Tests 1-50,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,58,0,1
+1795964766329,57,GET Work Order,200,OK,Stress_Tests 1-49,text,true,,3527,288,2,2,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,57,0,0
+1795964766352,57,GET Inventory,200,OK,Stress_Tests 1-50,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,57,0,1
+1795964766386,61,GET items,200,OK,Stress_Tests 1-49,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,60,0,1
+1795964766409,61,GET Work Order,200,OK,Stress_Tests 1-50,text,true,,3527,288,2,2,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,61,0,1
+1795964766447,57,GET Warehouses,200,OK,Stress_Tests 1-49,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,57,0,0
+1795964766470,57,GET items,200,OK,Stress_Tests 1-50,text,true,,849,262,2,2,http://greenlife.localhost:8000/api/resource/Item,57,0,1
+1795964766504,59,GET Inventory,200,OK,Stress_Tests 1-49,text,true,,2975,372,2,2,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,59,0,1
+1795964766527,60,GET Warehouses,200,OK,Stress_Tests 1-50,text,true,,859,267,2,2,http://greenlife.localhost:8000/api/resource/Warehouse,60,0,0
+1795964766563,59,GET Work Order,200,OK,Stress_Tests 1-49,text,true,,3527,288,2,2,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,59,0,0
+1795964766587,55,GET Inventory,200,OK,Stress_Tests 1-50,text,true,,2975,372,1,1,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,55,0,1
+1795964766643,60,GET Work Order,200,OK,Stress_Tests 1-50,text,true,,3527,288,1,1,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,60,0,0
+1795964766703,54,GET items,200,OK,Stress_Tests 1-50,text,true,,849,262,1,1,http://greenlife.localhost:8000/api/resource/Item,54,0,0
+1795964766758,53,GET Warehouses,200,OK,Stress_Tests 1-50,text,true,,859,267,1,1,http://greenlife.localhost:8000/api/resource/Warehouse,53,0,0
+1795964766811,52,GET Inventory,200,OK,Stress_Tests 1-50,text,true,,2975,372,1,1,http://greenlife.localhost:8000/api/resource/Bin?fields=%5B%22item_code%22%2C%22warehouse%22%2C%22actual_qty%22%2C%22projected_qty%22%2C%22valuation_rate%22%5D,52,0,1
+1795964766863,55,GET Work Order,200,OK,Stress_Tests 1-50,text,true,,3527,288,1,1,http://greenlife.localhost:8000/api/resource/Work%20Order/MFG-WO-2026-00154,55,0,0

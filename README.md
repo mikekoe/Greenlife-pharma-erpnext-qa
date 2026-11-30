@@ -58,6 +58,8 @@ A end-to-end manual and automation project that tests an ERPNext implementation 
 
 The system under test is a local development instance. This is a solo testing project, not an official Greenlife Pharmaceuticals production system and not an ERPNext tutorial.
 
+[▶ Watch Project Explainer Video](https://youtu.be/kddMix8QRBc?si=V4pqPreOgC-b33Zq)
+
 |                        |                                                |
 | ---------------------- | ---------------------------------------------- |
 | System Under Test      | ERPNext `16.55.0`                              |
