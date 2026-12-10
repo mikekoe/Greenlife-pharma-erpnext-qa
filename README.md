@@ -54,7 +54,7 @@
 
 <!-- [![Playwright Tests](https://github.com/mikekoe/ERPNext-analysis/actions/workflows/playwright.yml/badge.svg?branch=main)](https://github.com/mikekoe/ERPNext-analysis/actions/workflows/playwright.yml)-->
 
-A end-to-end manual and automation project that tests an ERPNext implementation configured for Greenlife Pharmaceuticals Limited, a pharmaceutical manufacturing and inventory case study set in Nigeria. It checks whether ERPNext supports procurement, batch-controlled warehouse stock, manufacturing and stock traceability correctly, using manual exploratory testing, Playwright UI automation, maria-db and Postman API tests.
+A project that tests an ERPNext implementation configured for Greenlife Pharmaceuticals Limited, a pharmaceutical manufacturing and inventory case study set in Nigeria. It checks whether ERPNext supports procurement, batch-controlled warehouse stock, manufacturing and stock traceability correctly. It uses manual exploratory testing, Playwright UI automation, maria-db and Postman API tests.
 
 The system under test is a local development instance. This is a solo testing project, not an official Greenlife Pharmaceuticals production system and not an ERPNext tutorial.
 
